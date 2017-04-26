@@ -621,3 +621,6 @@ Enjoy programming in React!
 * redux-devtools-doc-monitor
 * redux-devtools-log-monitor
 * sinon
+
+resources for enviornment:
+https://www.codecademy.com/articles/react-setup-i
