@@ -623,5 +623,7 @@ Enjoy programming in React!
 * sinon
 
 resources for enviornment:
+
 https://www.codecademy.com/articles/react-setup-i
+
 https://www.kirupa.com/react/setting_up_react_environment.htm
